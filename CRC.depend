@@ -1,0 +1,11 @@
+# depslib dependency file v1.0
+1760612197 source:d:\personal\practise set\crc\main.c
+	"CRC16_Meter.h"
+
+1760612097 source:d:\personal\practise set\crc\crc16_meter.c
+	"CRC16_Meter.h"
+
+1760612069 d:\personal\practise set\crc\crc16_meter.h
+	<stdio.h>
+	<stdint.h>
+
